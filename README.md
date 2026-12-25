@@ -2,9 +2,7 @@
 <h3 align="center">Full Stack Developer moving into AI Engineering<br/>Python · FastAPI · Next.js · Node.js · React Native</h3>
 
 <p align="center">
-  <a href="https://smohamed.vercel.app/">🌐 Portfolio</a> &nbsp;•&nbsp;
   <a href="https://www.linkedin.com/in/sidi-el-eyil/">💼 LinkedIn</a> &nbsp;•&nbsp;
-  <a href="https://stackoverflow.com/users/20037314/sidi-mohamed-el-eyil">📚 Stack Overflow</a> &nbsp;•&nbsp;
   <a href="mailto:eleyilsidimohamed@gmail.com">📫 Email</a>
 </p>
 
